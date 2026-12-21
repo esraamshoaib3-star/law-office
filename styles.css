@@ -142,7 +142,7 @@ ul,ol{margin:0;padding:0;list-style:none}
   display:flex;justify-content:space-between;align-items:center;gap:16px;
 }
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"";width:11px;height:11px;border-inline-end:1.8px solid var(--brass);border-bottom:1.8px solid var(--brass);transform:rotate(45deg);flex:none;transition:transform .2s ease;margin-top:-4px}
+.faq summary::after{content:"";width:11px;height:11px;border-inline-start:1.8px solid var(--brass);border-bottom:1.8px solid var(--brass);transform:rotate(45deg);flex:none;transition:transform .2s ease;margin-top:-5px}
 .faq details[open] summary::after{transform:rotate(-135deg);margin-top:2px}
 .faq p{padding:0 0 18px;font-size:13.5px;color:var(--ink2);line-height:1.9;max-width:64ch}
 
