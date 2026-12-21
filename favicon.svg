@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" rx="5" fill="#101a2b"/>
-  <rect x="9.2" y="9.2" width="13.6" height="13.6" transform="rotate(45 16 16)" fill="none" stroke="#a07f42" stroke-width="1.6"/>
-  <circle cx="16" cy="16" r="2.1" fill="#f4f5f6"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="6" fill="#12352a"/><circle cx="32" cy="32" r="21" fill="none" stroke="#9a7b3f" stroke-width="1.6"/><text x="32" y="42" text-anchor="middle" font-family="serif" font-size="26" fill="#f2ead9">م</text></svg>

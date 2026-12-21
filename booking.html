@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>احجز استشارة — مكتب الميزان</title>
+<meta name="description" content="حجز استشارة في خمس خطوات: الموضوع، البيانات، الموعد، العربون، التأكيد. نموذج تجريبي لا يرسل ولا يحفظ شيئًا.">
+<meta name="theme-color" content="#12352a">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/amiri-arabic-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/plex-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body>
+<a class="skip" href="#main">تجاوز إلى المحتوى</a>
+<header class="site-head">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><span class="mono" aria-hidden="true">م</span><span class="brand-txt"><b>مكتب الميزان</b><span>للمحاماة والاستشارات</span></span></a>
+    <nav class="nav" aria-label="التنقل الرئيسي"><a href="index.html">الرئيسية</a><a href="about.html">عن المكتب</a><div class="has-sub"><a href="practice.html">التخصصات</a><div class="sub"><a href="area-family.html">الأسرة والأحوال الشخصية</a><a href="area-contracts.html">العقود والملكية</a><a href="area-labor.html">قانون العمل</a><a href="area-corporate.html">الشركات والتأسيس</a><a href="area-criminal.html">القانون الجنائي</a><a href="area-tax.html">الضرائب والمنازعات الضريبية</a></div></div><a href="team.html">الفريق</a><a href="articles.html">مقالات</a><a href="agenda.html">الأجندة</a><a href="faq.html">الأسئلة</a></nav>
+    <a class="btn sm head-cta" href="booking.html">احجز استشارة</a>
+    <button class="navtoggle" type="button" aria-expanded="false" aria-controls="drawer" aria-label="القائمة"><i></i><i></i></button>
+  </div>
+</header>
+<div class="drawer" id="drawer" hidden>
+  <div class="dhead"><a class="brand" href="index.html"><span class="mono" aria-hidden="true">م</span><span class="brand-txt"><b>مكتب الميزان</b><span>للمحاماة والاستشارات</span></span></a><button class="navtoggle" type="button" aria-expanded="true" aria-controls="drawer" aria-label="إغلاق القائمة"><i></i><i></i></button></div>
+  <nav aria-label="قائمة الجوال">
+    <a href="index.html">الرئيسية</a>
+    <a href="about.html">عن المكتب</a>
+    <a href="practice.html">التخصصات</a>
+    <a href="area-family.html">الأسرة والأحوال الشخصية</a><a href="area-contracts.html">العقود والملكية</a><a href="area-labor.html">قانون العمل</a><a href="area-corporate.html">الشركات والتأسيس</a><a href="area-criminal.html">القانون الجنائي</a><a href="area-tax.html">الضرائب والمنازعات الضريبية</a>
+    <a href="team.html">الفريق</a>
+    <a href="articles.html">مقالات</a>
+    <a href="agenda.html">الأجندة</a>
+    <a href="faq.html">الأسئلة الشائعة</a>
+    <a href="privacy.html">الخصوصية والسرية</a>
+  </nav>
+  <a class="btn" href="booking.html">احجز استشارة</a>
+  <p class="dnote">صفحة تجريبية — المحتوى أمثلة، ولا توجد أرقام تواصل.</p>
+</div>
+<main id="main">
+<section class="page-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="مسار"><a href="index.html">الرئيسية</a><i>/</i><span>احجز استشارة</span></nav>
+    <p class="kicker">احجز استشارة</p>
+    <h1>خمس خطوات، ثم موعد في الأجندة.</h1>
+    <p class="lead">الموضوع، ثم البيانات، ثم الموعد، ثم العربون، ثم التأكيد. النموذج يتحقق من البيانات ويعرض تأكيدًا فقط، ولا يرسل ولا يحفظ شيئًا.</p>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:clamp(22px,3.4vw,38px)">
+  <div class="wrap book">
+    <form class="panel" id="booking" novalidate>
+      <ol class="stepper" id="stepper">
+        <li class="on" data-step="1"><b>01</b>الموضوع</li>
+        <li data-step="2"><b>02</b>البيانات</li>
+        <li data-step="3"><b>03</b>الموعد</li>
+        <li data-step="4"><b>04</b>العربون</li>
+        <li data-step="5"><b>05</b>التأكيد</li>
+      </ol>
+
+      <div class="pane on" data-pane="1">
+        <p class="flabel">ما هو موضوع الاستشارة؟</p>
+        <div class="opts" id="area-opts"><label><input type="radio" name="area" value="الأسرة والأحوال الشخصية">الأسرة والأحوال الشخصية</label><label><input type="radio" name="area" value="العقود والملكية">العقود والملكية</label><label><input type="radio" name="area" value="قانون العمل">قانون العمل</label><label><input type="radio" name="area" value="الشركات والتأسيس">الشركات والتأسيس</label><label><input type="radio" name="area" value="القانون الجنائي">القانون الجنائي</label><label><input type="radio" name="area" value="الضرائب والمنازعات الضريبية">الضرائب والمنازعات الضريبية</label><label class="wide"><input type="radio" name="area" value="مش متأكد">مش متأكد — سأشرح الموضوع في الخطوة التالية</label></div>
+        <p class="err" id="err-area">اختر موضوعًا واحدًا، أو «مش متأكد».</p>
+        <div class="actions"><span></span><button class="btn" type="button" data-next="2">التالي</button></div>
+      </div>
+
+      <div class="pane" data-pane="2">
+        <div class="field"><label for="f-name">الاسم</label><input id="f-name" type="text" name="name" autocomplete="name" placeholder="الاسم كما تحب أن نناديك"><p class="err" id="err-name">اكتب الاسم (3 أحرف على الأقل).</p></div>
+        <div class="field"><label for="f-phone">رقم الموبايل <span class="hint">11 رقمًا يبدأ بـ 01 — لن يُرسل، النموذج تجريبي</span></label><input id="f-phone" type="tel" name="phone" inputmode="numeric" autocomplete="tel" placeholder="01xxxxxxxxx"><p class="err" id="err-phone">رقم الموبايل لازم 11 رقم ويبدأ بـ 01.</p></div>
+        <div class="field"><label for="f-desc">وصف قصير للموضوع <span class="hint">جملتان تكفيان — لا ترسل مستندات</span></label><textarea id="f-desc" name="desc" placeholder="مثال: عقد إيجار تجاري انتهى، وصاحب العقار يطلب زيادة غير مكتوبة."></textarea><p class="err" id="err-desc">اكتب وصفًا قصيرًا (15 حرفًا على الأقل).</p></div>
+        <div class="actions"><button class="btn ghost" type="button" data-back="1">السابق</button><button class="btn" type="button" data-next="3">التالي</button></div>
+      </div>
+
+      <div class="pane" data-pane="3">
+        <p class="flabel">اختر يومًا</p>
+        <div class="opts" id="day-opts"></div>
+        <p class="err" id="err-day">اختر يومًا متاحًا.</p>
+        <p class="flabel" style="margin-top:18px">اختر وقتًا</p>
+        <div class="opts" id="time-opts"></div>
+        <p class="err" id="err-time">اختر وقتًا متاحًا.</p>
+        <div class="actions"><button class="btn ghost" type="button" data-back="2">السابق</button><button class="btn" type="button" data-next="4">التالي</button></div>
+      </div>
+
+      <div class="pane" data-pane="4">
+        <p class="flabel">عربون حجز الموعد</p>
+        <div class="review" style="margin-bottom:16px">
+          <dl><dt>العربون</dt><dd><b>300 ج.م</b> — يُخصم من أتعاب الاستشارة</dd><dt>يُدفع</dt><dd>بعد تأكيد الموعد، لا قبله</dd></dl>
+        </div>
+        <div class="opts">
+          <label><input type="radio" name="pay" value="فودافون كاش">فودافون كاش</label>
+          <label><input type="radio" name="pay" value="إنستاباي">إنستاباي</label>
+        </div>
+        <p class="err" id="err-pay">اختر طريقة الدفع.</p>
+        <p class="demo-note" style="border-top:0;padding-top:8px;margin-top:12px">لا تُعرض أرقام محافظ أو حسابات في هذه الصفحة. في العمل الفعلي تُرسل بيانات التحويل في رسالة التأكيد، وليس على صفحة عامة. العربون في هذا النموذج تجريبي ولا يُدفع فعلًا.</p>
+        <label style="display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:13.5px;margin-top:6px"><input type="checkbox" id="agree" style="width:auto;margin-top:4px">أفهم أن هذه صفحة تجريبية، وأن الحجز لا يُرسل ولا يُحفظ.</label>
+        <p class="err" id="err-agree">لازم توافق على الملاحظة قبل المتابعة.</p>
+        <div class="actions"><button class="btn ghost" type="button" data-back="3">السابق</button><button class="btn" type="button" data-next="5">التالي</button></div>
+      </div>
+
+      <div class="pane" data-pane="5">
+        <div class="review">
+          <dl>
+            <dt>الموضوع</dt><dd id="r-area">—</dd>
+            <dt>الاسم</dt><dd id="r-name">—</dd>
+            <dt>الموبايل</dt><dd id="r-phone">—</dd>
+            <dt>الوصف</dt><dd id="r-desc">—</dd>
+            <dt>الموعد</dt><dd id="r-slot">—</dd>
+            <dt>العربون</dt><dd id="r-pay">—</dd>
+          </dl>
+        </div>
+        <p class="demo-note">راجع البيانات ثم اضغط تأكيد. لا شيء سيُرسل بعد الضغط.</p>
+        <div class="actions"><button class="btn ghost" type="button" data-back="4">السابق</button><button class="btn brass" type="submit">تأكيد الحجز</button></div>
+      </div>
+
+      <div class="pane" data-pane="done">
+        <div class="done">
+          <div class="tick" aria-hidden="true">✓</div>
+          <h3>تم التحقق من الطلب</h3>
+          <p id="done-text">—</p>
+          <p class="again"><a class="btn ghost" href="booking.html">حجز آخر</a> <a class="btn ghost" href="agenda.html">الأجندة</a></p>
+        </div>
+      </div>
+
+      <p class="demo-note">نسخة تجريبية: النموذج يتحقق من البيانات ويعرض تأكيدًا فقط، ولا يرسل ولا يحفظ أي شيء. لا توجد أرقام تواصل في هذه الصفحة — التواصل من النموذج وحده.</p>
+    </form>
+
+    <div>
+      <div class="sec-head" style="margin-bottom:20px"><p class="kicker">قبل الحجز</p><h2 class="sec-title" style="font-size:clamp(1.3rem,2.4vw,1.6rem)">ما الذي يحدث بعد الحجز؟</h2></div>
+      <ul class="list-plain">
+        <li>يظهر الموعد في الأجندة أسفل الصفحة، بنفس شكل أجندة المكتب.</li>
+        <li>في العمل الفعلي: تُرسل رسالة تأكيد فيها الموعد وبيانات العربون.</li>
+        <li>قبل اللقاء: نطلب المستندات المذكورة في صفحة التخصص فقط.</li>
+        <li>اللقاء الأول 45 دقيقة، ويُخصص لقراءة الملف لا لإعطاء رأي سريع.</li>
+      </ul>
+      <div class="note" style="margin-top:22px"><b>البيانات:</b> لا تُرسل ولا تُحفظ. تفاصيل ذلك في <a href="privacy.html">صفحة الخصوصية</a>.</div>
+    </div>
+  </div>
+</section>
+
+<section class="sec rule">
+  <div class="wrap">
+    <div class="sec-head"><p class="kicker">الأجندة</p><h2 class="sec-title">الموعد الذي حجزته يظهر هنا.</h2><p class="sec-lead">نفس عرض الأجندة الأسبوعي الموجود في <a href="agenda.html">صفحة الأجندة</a>. المواعيد المحجوزة أمثلة، وموعدك يظهر بلون مختلف.</p></div>
+    <div class="agenda" id="agenda" data-mode="booking">
+      <div class="ag-head"><h2>هذا الأسبوع</h2><span class="range" id="ag-range"></span></div>
+      <div class="ag-legend"><span><i class="dot-book"></i>محجوز (مثال)</span><span><i class="dot-new"></i>حجزك من النموذج</span><span><i class="dot-free"></i>متاح</span></div>
+      <div class="week" id="ag-week"></div>
+      <div class="ag-foot">أجندة تجريبية: تُصفَّر بمجرد تحديث الصفحة، ولا تُحفظ في أي مكان. لا توجد بيانات عملاء حقيقية.</div>
+    </div>
+  </div>
+</section>
+</main><footer class="site-foot">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <a class="brand" href="index.html"><span class="mono" aria-hidden="true">م</span><span class="brand-txt"><b>مكتب الميزان</b><span>للمحاماة والاستشارات</span></span></a>
+        <p class="fabout">مكتب محاماة يعمل في قضايا الأسرة والعقود والعمل والشركات والجنائي والضرائب. نبدأ بورقة واضحة: أين يقف موقفك، وما الخيارات، وما الخطوة التالية.</p>
+      </div>
+      <div class="fcol"><h4>الصفحات</h4><a href="index.html">الرئيسية</a><a href="about.html">عن المكتب</a><a href="practice.html">التخصصات</a><a href="team.html">الفريق</a><a href="articles.html">مقالات</a><a href="agenda.html">الأجندة</a><a href="faq.html">الأسئلة</a><a href="privacy.html">الخصوصية والسرية</a><a href="booking.html">احجز استشارة</a></div>
+      <div class="fcol"><h4>التخصصات</h4><a href="area-family.html">الأسرة والأحوال الشخصية</a><a href="area-contracts.html">العقود والملكية</a><a href="area-labor.html">قانون العمل</a><a href="area-corporate.html">الشركات والتأسيس</a><a href="area-criminal.html">القانون الجنائي</a><a href="area-tax.html">الضرائب والمنازعات الضريبية</a></div>
+    </div>
+    <div class="fbot">
+      <span><b>صفحة تجريبية — المحتوى كله أمثلة، والمكتب والأسماء غير حقيقية. لا توجد أرقام تواصل ولا بريد ولا عنوان، والتواصل من النموذج فقط.</b></span>
+      <span>المحتوى للتعريف بالخدمة، وليس استشارة قانونية. المقالات معلومات عامة لا تُغني عن رأي قانوني في حالة بعينها.</span>
+    </div>
+  </div>
+</footer>
+<script src="app.js?v=1" defer></script>
+</body>
+</html>
