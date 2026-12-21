@@ -98,7 +98,7 @@
           slots += '<span class="slot free"><b>' + t + '</b>متاح</span>';
         }
       });
-      html += '<div class="day"><h3>' + name + '<em>' + dt.getDate() + '</em></h3><div class="slots">' + slots + '</div></div>';
+      html += '<div class="day"><h3><span class="dn">' + name + '</span><span class="dd">' + dt.getDate() + '</span></h3><div class="slots">' + slots + '</div></div>';
     });
     host.innerHTML = html;
   }
